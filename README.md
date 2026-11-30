@@ -3,7 +3,7 @@
 # Nguyễn Mạnh Thắng (JaseSous)
 ### IT Student @ SGU | Informatics Mentor | Competitive Programmer
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=2nd-year+IT+Student+at+SGU;TA+at+Binh+Hung+Hoa+High+School;Algorithm+Enthusiast+%26+LeetCoder)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=3rd-year+IT+Student+at+SGU;TA+at+Binh+Hung+Hoa+High+School;Algorithm+Enthusiast+%26+LeetCoder)](https://git.io/typing-svg)
 
 ---
 
