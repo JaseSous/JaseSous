@@ -10,7 +10,7 @@
 ### 🌟 About Me
 <div align="left">
   
-- 🏫 **Education:** 2nd-year IT Student at **Sai Gon University (SGU)**.
+- 🏫 **Education:** 3rd-year IT Student at **Sai Gon University (SGU)**.
 - 👨‍🏫 **Teaching:** Teaching Assistant for the Competitive Programming Team at **Binh Hung Hoa High School** (Binh Tan, HCMC).
 - 💻 **Passionate about:** Algorithms, Data Structures, and building personal projects.
 - 🎯 **Goal:** Level up on LeetCode and contribute more to the developer community.
